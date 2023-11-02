@@ -1,6 +1,6 @@
 # Main
-- Home
-- Help
+- [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
+- [Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
 
 # Changelogs
 
