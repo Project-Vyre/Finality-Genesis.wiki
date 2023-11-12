@@ -1,14 +1,15 @@
 # Main
 
 - [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
-- [Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
+- [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
+- [Modpack Tips](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
 
 # Changelogs
 
+Sorted by newest version.
+
 <details>
 <summary>1.19.2</summary>
-
-Sorted by newest version.
 
 ## 0.2.0 - Minecraft 1.19.2 Releases
 - [0.2.0-rc3d](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3d)
