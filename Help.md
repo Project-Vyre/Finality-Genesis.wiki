@@ -1,6 +1,6 @@
-This page should answer most of the common questions.
+This page should answer most common questions. For modpack related advice, please go to the [Modpack Tips](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips) page.
 
-**What should be backed up in case something goes wrong?**
+## What should be backed up in case something goes wrong?
 
 Here are the folder paths. Subsitute `.minecraft` with the modpack's Instance name. If you are using the CurseForge app, it should be `Instances/Finality Genesis`.
 
@@ -14,9 +14,19 @@ Here are the folder paths. Subsitute `.minecraft` with the modpack's Instance na
 | `.minecraft/XaeroWaypoints` | Contains all of your Xaero's Minimap / World Map related waypoints. |
 | `.minecraft/XaeroWaypoints_BACKUP032021` | or whichever name it has at the time of backup generation. Contains a backup of your Xaero's Minimap / World Map related waypoints. |
 | `.minecraft/XaeroWorldMap` | Contains all of your Xaero's World Map related data. |
-| `.minecraft/options.txt` | Your Minecraft settings and keybinds. |
+| `.minecraft/options.txt` | Contains your Minecraft settings and keybinds. |
 
-**How do I install REI?**
+## How do I install REI?
 
-- Remove JEI from the modpack.
-- Install Roughly Enough Items and REI Plugin Compatibilities.
+The modpack works with REI, though with some minor inconveniences if REIPC does not yet support the JEI plugin that the mod uses.
+
+### Using the CurseForge app
+
+1. Click the three **circular dots** next to the <ins>orange</ins> `Play` button. This should open a menu with a bunch of options.
+2. Click **Profile Options**
+3. Under the header that says **Content Management** check the box that says: *Allow content management for this profile*
+4. Click the little puzzle piece icon and search for:
+  - [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)
+  - [REI Plugin Compatibilities (REIPC)](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items-hacks)
+5. Remove JEI from the modpack by clicking the small trash can icon. However, **DO NOT** disable it! This will cause other mods to disable themselves.
+6. You have successfully installed REI and REIPC into the modpack.
