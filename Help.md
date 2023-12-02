@@ -2,7 +2,7 @@ This page should answer most common questions. For modpack related advice, pleas
 
 ## What should be backed up in case something goes wrong?
 
-Here are the folder paths. Subsitute `.minecraft` with the modpack's Instance name. If you are using the CurseForge app, it should be `Instances/Finality Genesis`.
+Here are the folder paths. Subsitute `.minecraft` with the modpack's Instance name. If you are using the CurseForge app, it should be `curseforge/minecraft/Instances/Finality Genesis`.
 
 | Location | Description |
 | -------- | ----------- |
