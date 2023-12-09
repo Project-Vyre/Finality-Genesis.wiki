@@ -13,11 +13,12 @@
 Sorted by newest version.
 
 <details>
+
 <summary>1.19.2</summary>
 
 ## 0.2.0 - Minecraft 1.19.2 Releases
-- 0.2.0-build.15
-- 0.2.0-build.8-12
+
+- [0.2.0](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0)
 - [0.2.0-rc3d](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3d)
 - [0.2.0-rc3c](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3c)
 - [0.2.0-rc3b](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3b)
@@ -29,6 +30,7 @@ Sorted by newest version.
 </details>
 
 <details>
+
 <summary>1.20.x</summary>
 
 ## 0.1.0 - Minecraft 1.20.x Releases
