@@ -33,10 +33,10 @@ A footnote can also have multiple lines[^2].
 
 Here is a table to view the development and support status of the modpack.
 
-| Minecraft Version | Notes |
-| --- | --- |
-| 1.20.1 | Dependencies missing: KubeJS Create, MoreJS, ProbeJS |
-| 1.19.2 | Supported |
+| Minecraft Version | Status | Notes |
+| --- | --- | --- |
+| 1.20.1 | N/A | Missing a few core mods. |
+| 1.19.2 | Supported | Development priority |
 
 # Self-Hosted Server
 
