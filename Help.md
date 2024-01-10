@@ -18,7 +18,7 @@ Here are the folder paths. Subsitute `.minecraft` with the modpack's Instance na
 
 ## How do I install REI?
 
-The modpack works with REI, though with some minor inconveniences if REIPC does not yet support the JEI plugin that the mod uses.
+The modpack works with REI and even has compatibility with it, though with some minor inconveniences if REIPC does not yet support the JEI plugin that the mod uses.
 
 ### Using the CurseForge app
 
@@ -30,3 +30,14 @@ The modpack works with REI, though with some minor inconveniences if REIPC does 
   - [REI Plugin Compatibilities (REIPC)](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items-hacks)
 5. Remove JEI from the modpack by clicking the small trash can icon. However, **DO NOT** disable it! This will cause other mods to disable themselves.
 6. You have successfully installed REI and REIPC into the modpack.
+
+## All the recipes are missing or the modpack isn't starting up! What do I do?
+
+Here are a few possibilities that can be happening:
+
+- You added one or more of the mods in the mod blacklist, please remove all of them. I will not address bug reports or crashes related to:
+  - MCreator mods 
+  - Oculus
+  - and other mods in the blacklist.
+- The modpack did not install properly for some reason.
+  - I made sure that the modpack installs correctly through the CurseForge app before releasing an update, so you can't really blame it on me.
