@@ -1,16 +1,21 @@
 # Main
 
-- [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
-- [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
+### [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
+
+### [Translation](https://github.com/Project-Vyre/Finality-Genesis/Translation)
+
+### [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
+
   - [Backing Up Data](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help#what-should-be-backed-up-in-case-something-goes-wrong)
   - [Installing REI](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help#how-do-i-install-rei)
-- [Modpack Tips](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
+
+### [Modpack Tips](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
 
 ---
 
 # Changelogs
 
-Sorted by newest version.
+Sorted by newest version. Click to expand.
 
 <details>
 
