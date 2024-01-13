@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
 
-### [Translation](https://github.com/Project-Vyre/Finality-Genesis/Translation)
+### [Translation](https://github.com/Project-Vyre/Finality-Genesis/wiki/Translation)
 
 ### [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
 
