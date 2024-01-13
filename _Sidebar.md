@@ -15,30 +15,25 @@
 
 # Changelogs
 
-Sorted by newest version. Click to expand.
+Sorted by newest version.
+
+## [1.19.2](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2)
 
 <details>
 
-<summary>1.19.2</summary>
+<summary>1.19.2 changelogs</summary>
 
-## 0.2.0 - Minecraft 1.19.2 Releases
-
-- [0.2.0](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0)
-- [0.2.0-rc3d](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3d)
-- [0.2.0-rc3c](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3c)
-- [0.2.0-rc3b](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3b)
-- [0.2.0-rc3a](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3a)
-- [0.2.0-rc3](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc3)
-- [0.2.0-rc2](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc2)
-- [0.2.0-rc1](https://github.com/Project-Vyre/Finality-Genesis/wiki/0.2.0-rc1)
+Work in progress due to a restructure of the GitHub Wiki. Use the Pages dropdown menu above the custom side bar temporarily while this is sorted.
 
 </details>
 
+## 1.20.1
+
 <details>
 
-<summary>1.20.x</summary>
+<summary>1.20.1</summary>
 
-## 0.1.0 - Minecraft 1.20.x Releases
+## 0.1.0 - Minecraft 1.20.1 Releases
 Nothing available yet.
 
 </details>
