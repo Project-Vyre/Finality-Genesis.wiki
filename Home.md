@@ -29,14 +29,28 @@ A footnote can also have multiple lines[^2].
 
 -->
 
-# Status
+# Development Status
 
-Here is a table to view the development and support status of the modpack.
+Here is a table to view the development and support status of the modpack on both CurseForge and Modrinth.
+
+## CurseForge
 
 | Minecraft Version | Status | Notes |
 | --- | --- | --- |
-| 1.20.1 | N/A | Missing a few core mods. |
-| 1.19.2 | Supported | Development priority |
+| NeoForge 1.20.1 | In development | Missing a few core mods. |
+| Forge 1.19.2 | Supported | Development priority |
+
+## Modrinth
+
+> [!NOTICE]
+> Currently the Modrinth app UI requires a few adjustments, specifically adding the feature to sort by which mods have updates available. Until this feature is added, efforts to publish to Modrinth will not be pursued and 3rd-party ports are not allowed. I will not tolerate having to go through all pages in a modpack instance. **Using the update all button is not an option in case a mod shouldn't be updated past a certain version.**
+
+| Minecraft Version | Status | Notes |
+| --- | --- | --- |
+| NeoForge 1.20.1 | N/A | Missing a few core mods. |
+| Forge 1.19.2 | N/A | Missing a few core mods. |
+
+---
 
 # Self-Hosted Server
 
