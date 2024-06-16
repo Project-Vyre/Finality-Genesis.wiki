@@ -37,7 +37,8 @@ Here is a table to view the development and support status of the modpack on bot
 
 | Minecraft Version | Status | Notes |
 | --- | --- | --- |
-| NeoForge 1.20.1 | In development | Missing a few core mods. |
+| NeoForge 1.21.0 | Waiting | Waiting for KubeJS & Create to be available publicly. |
+| Forge 1.20.1 | In development | Missing a few core mods. |
 | Forge 1.19.2 | Supported | Development priority |
 
 ## Modrinth
@@ -47,7 +48,7 @@ Here is a table to view the development and support status of the modpack on bot
 
 | Minecraft Version | Status | Notes |
 | --- | --- | --- |
-| NeoForge 1.20.1 | N/A | Missing a few core mods. |
+| Forge 1.20.1 | N/A | Missing a few core mods. |
 | Forge 1.19.2 | N/A | Missing a few core mods. |
 
 ---

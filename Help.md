@@ -18,6 +18,9 @@ Here are the folder paths. Subsitute `.minecraft` with the modpack's Instance na
 
 ## How do I install REI?
 
+> [!IMPORTANT]
+> REI will no longer have built in compatibility with the modpack after 1.20.1 until its reliability issues have been fixed.
+
 The modpack works with REI and even has compatibility with it, though with some minor inconveniences if REIPC does not yet support the JEI plugin that the mod uses.
 
 ### Using the CurseForge app
