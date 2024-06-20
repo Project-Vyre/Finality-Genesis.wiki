@@ -1,6 +1,7 @@
 # Main
 
 - [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
+- [Server Hosting](https://github.com/Project-Vyre/Finality-Genesis/wiki/Server-Hosting)
 - [Modpack Tips](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
 - [Common Issues](https://github.com/Project-Vyre/Finality-Genesis/wiki/Common-Issues)
 - [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
