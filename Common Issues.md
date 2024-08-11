@@ -7,7 +7,8 @@
 - Pluto
 - Canary
 - Radium
-- Sound Physics Remastered
+- ~~Sound Physics Remastered~~
+  - Edit: Now exempt due to an update that addresses issues with Create.
 - EntityCulling
 
 # First Installation Issues
