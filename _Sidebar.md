@@ -6,7 +6,7 @@
 - [Common Issues](https://github.com/Project-Vyre/Finality-Genesis/wiki/Common-Issues)
 - [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
   - [Backing Up Data](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help#what-should-be-backed-up-in-case-something-goes-wrong)
-  - [Installing REI](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help#how-do-i-install-rei)
+- [Roughly Enough Items](https://github.com/Project-Vyre/Finality-Genesis/wiki/Roughly-Enough-Items)
 - [Translation](https://github.com/Project-Vyre/Finality-Genesis/wiki/Translation)
 
 ---
