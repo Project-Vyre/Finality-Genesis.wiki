@@ -18,26 +18,21 @@
 <details>
 <summary>Changelogs</summary>
 
-Work in progress due to a restructure of the GitHub Wiki. Use the Pages dropdown menu above the custom side bar temporarily while this is sorted.
-
-- [1.20.1](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1)
-- 0.1.1-beta.26
-- 0.1.1-beta.25
-- 0.1.1-beta.24
-- 0.1.1-beta.23
-- 0.1.1-beta.22
-
-## 0.1.0 - Minecraft 1.20.1 Releases
-
-- 0.1.0-beta.21
-- 0.1.0-beta.20
-- 0.1.0-beta.19
-- 0.1.0-beta.18
-- 0.1.0-beta.17
-- 0.1.0-beta.16
-- 0.1.0-beta.15
-- 0.1.0-alpha.6
-- 0.1.0-alpha.5
+- [1201.1.2-beta.27 (In Progress)](https://github.com/Project-Vyre/Finality-Genesis/wiki/1201.1.2-beta.27)
+- [0.1.1-beta.26](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.26)
+- [0.1.1-beta.25](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.25)
+- [0.1.1-beta.24](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.24)
+- [0.1.1-beta.23](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.23)
+- [0.1.1-beta.22](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.22)
+- [0.1.0-beta.21](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.21)
+- [0.1.0-beta.20](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.20)
+- [0.1.0-beta.19](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.19)
+- [0.1.0-beta.18](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.18)
+- [0.1.0-beta.17](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.17)
+- [0.1.0-beta.16](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.16)
+- [0.1.0-beta.15](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90beta.15)
+- [0.1.0-alpha.6](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90alpha.6)
+- [0.1.0-alpha.5](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.0%E2%80%90alpha.5)
 
 </details>
 
