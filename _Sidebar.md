@@ -15,9 +15,6 @@
 - [Common Issues](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-Common-Issues)
 - [FAQ](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-FAQ)
 
-> [!IMPORTANT]
-> These changelogs are for 1.20.1 if you have missed the painfully obvious header above this important notice.
-
 <details>
 <summary>Changelogs</summary>
 
