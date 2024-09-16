@@ -3,7 +3,6 @@
 - [Home](https://github.com/Project-Vyre/Finality-Genesis/wiki)
 - [Server Hosting](https://github.com/Project-Vyre/Finality-Genesis/wiki/Server-Hosting)
 - [Modpack Tips](https://github.com/Project-Vyre/Finality-Genesis/wiki/Tips)
-- [Common Issues](https://github.com/Project-Vyre/Finality-Genesis/wiki/Common-Issues)
 - [Technical Help](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help)
   - [Backing Up Data](https://github.com/Project-Vyre/Finality-Genesis/wiki/Help#what-should-be-backed-up-in-case-something-goes-wrong)
 - [Roughly Enough Items](https://github.com/Project-Vyre/Finality-Genesis/wiki/Roughly-Enough-Items)
@@ -13,6 +12,7 @@
 
 # 1.20.1
 
+- [Common Issues](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-Common-Issues)
 - [FAQ](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-FAQ)
 
 > [!IMPORTANT]
@@ -46,6 +46,7 @@ Work in progress due to a restructure of the GitHub Wiki. Use the Pages dropdown
 
 # 1.19.2
 
+- [Common Issues](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2-Common-Issues)
 - [FAQ](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2-FAQ)
 
 <details>
