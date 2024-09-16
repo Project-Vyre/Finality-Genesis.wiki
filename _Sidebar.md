@@ -11,27 +11,49 @@
 
 ---
 
-# Changelogs
+# 1.20.1
 
-Sorted by newest version.
+- [FAQ](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-FAQ)
 
-- [1.20.1](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1)
+> [!IMPORTANT]
+> These changelogs are for 1.20.1 if you have missed the painfully obvious header above this important notice.
 
 <details>
-<summary>1.20.1 changelog sections</summary>
+<summary>1.20.1 Changelogs</summary>
+
+Work in progress due to a restructure of the GitHub Wiki. Use the Pages dropdown menu above the custom side bar temporarily while this is sorted.
+
+- [1.20.1](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1)
+- 0.1.1-beta.26
+- 0.1.1-beta.25
+- 0.1.1-beta.24
+- 0.1.1-beta.23
+- 0.1.1-beta.22
 
 ## 0.1.0 - Minecraft 1.20.1 Releases
-Nothing available yet.
+
+- 0.1.0-beta.21
+- 0.1.0-beta.20
+- 0.1.0-beta.19
+- 0.1.0-beta.18
+- 0.1.0-beta.17
+- 0.1.0-beta.16
+- 0.1.0-beta.15
+- 0.1.0-alpha.6
+- 0.1.0-alpha.5
 
 </details>
 
-- [1.19.2](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2)
+# 1.19.2
+
+- [FAQ](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2-FAQ)
 
 <details>
 <summary>1.19.2 changelog sections</summary>
 
 Work in progress due to a restructure of the GitHub Wiki. Use the Pages dropdown menu above the custom side bar temporarily while this is sorted.
 
+- [1.19.2](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2)
 - [0.2.1-mc1.19.2](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2#finality-genesis-021-changelogs)
   - All build changelogs go below...
 - [0.2.0-mc1.19.2](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.19.2#finality-genesis-020-changelogs)
