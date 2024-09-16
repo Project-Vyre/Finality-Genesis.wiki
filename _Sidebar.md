@@ -19,7 +19,7 @@
 > These changelogs are for 1.20.1 if you have missed the painfully obvious header above this important notice.
 
 <details>
-<summary>1.20.1 Changelogs</summary>
+<summary>Changelogs</summary>
 
 Work in progress due to a restructure of the GitHub Wiki. Use the Pages dropdown menu above the custom side bar temporarily while this is sorted.
 
