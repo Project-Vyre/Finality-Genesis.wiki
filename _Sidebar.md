@@ -18,7 +18,7 @@
 <details>
 <summary>Changelogs</summary>
 
-- [1201.1.2-beta.27 (In Progress)](https://github.com/Project-Vyre/Finality-Genesis/wiki/1201.1.2-beta.27)
+- [1201.1.2-beta.27 (In Progress)](https://github.com/Project-Vyre/Finality-Genesis/wiki/1201.1.2%E2%80%90beta.27)
 - [0.1.1-beta.26](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.26)
 - [0.1.1-beta.25](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.25)
 - [0.1.1-beta.24](https://github.com/Project-Vyre/Finality-Genesis/wiki/1.20.1-%E2%80%90-0.1.1%E2%80%90beta.24)
